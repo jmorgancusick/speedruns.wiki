@@ -110,5 +110,3 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
         * **Note:** use given password in slack
 
         * **Note:** "exit" or Ctrl-D to exit MySQL prompt
-
-    * see [MySQL Page](https://github.com/jmcusick/currencyhft/wiki/MySQL-Notes) for more info
