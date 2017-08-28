@@ -110,3 +110,18 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
         * **Note:** use given password in slack
 
         * **Note:** "exit" or Ctrl-D to exit MySQL prompt
+
+## Setup Repo
+
+1. [Setup git ssh key](https://github.com/jmcusick/currencyhft/wiki/Setup-Git-SSH-Key)
+
+11. Pull repo from github
+    
+~~~
+cd ~/Documents
+mkdir sdd
+cd sdd
+git clone git@github.com:jmcusick/currencyhft.git
+~~~
+
+3. **Add credentials file (see slack)**
