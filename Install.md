@@ -111,6 +111,8 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
         * **Note:** "exit" or Ctrl-D to exit MySQL prompt
 
+### TODO: more requirements (bower, angular, etc.)
+
 ## Setup Repo
 
 1. [Setup git ssh key](https://github.com/jmcusick/speedruns/wiki/Setup-Git-SSH-Key)
@@ -125,3 +127,5 @@ git clone git@github.com:jmcusick/speedruns.git
 ~~~
 
 3. **Add credentials file (see slack)**
+
+## Start Server
