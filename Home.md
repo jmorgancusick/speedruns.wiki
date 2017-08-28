@@ -6,4 +6,4 @@
 
 | Title | Description |
 | ----- | ----------- |
-| [Install](https://github.com/jmcusick/currencyhft/wiki/Setup-Local-Server) | Install the currency server |
+| [Install](https://github.com/jmcusick/speedruns/wiki/Install) | Install the currency server |
