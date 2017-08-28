@@ -119,9 +119,9 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
     
 ~~~
 cd ~/Documents
-mkdir sdd
-cd sdd
-git clone git@github.com:jmcusick/currencyhft.git
+mkdir gsa
+cd gsa
+git clone git@github.com:jmcusick/speedruns.git
 ~~~
 
 3. **Add credentials file (see slack)**
