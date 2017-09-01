@@ -30,7 +30,7 @@
 
 7. Click Start
 
-7. Select the ubuntu-16.04.2-desktop-amd64.iso file you just downloaded
+7. Select the ubuntu-16.04.3-desktop-amd64.iso file you just downloaded
 
     * Click Start
 
