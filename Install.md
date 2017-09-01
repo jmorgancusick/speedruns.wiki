@@ -4,7 +4,7 @@
 
     * Select the operating system that you are _currently_ running (your "host")
 
-2. Download [Ubuntu Desktop 16.04](https://www.ubuntu.com/download/desktop)
+2. Download [Ubuntu Desktop 16.04 LTS](https://www.ubuntu.com/download/desktop)
 
     * Select "Not now, take me to the download"
 
