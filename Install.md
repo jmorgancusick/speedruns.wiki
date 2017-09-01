@@ -47,7 +47,7 @@
 
 8. More Ubuntu Installation
 
-    * Select New York as region and click "Continue" (should be default)
+    * Select your region and click "Continue" (should be default)
 
     * Select "English (US)" for keyboard layout and click "Continue" (should be default)
 
