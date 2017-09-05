@@ -105,11 +105,12 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
         * **Note:** blank password
 
+        * **Note:** "exit" or Ctrl-D to exit MySQL prompt
+
         `mysql -u auth -p -h ec2-13-59-191-87.us-east-2.compute.amazonaws.com`
 
         * **Note:** use given password
 
-        * **Note:** "exit" or Ctrl-D to exit MySQL prompt
 
 ### TODO: more requirements (bower, angular, etc.)
 
