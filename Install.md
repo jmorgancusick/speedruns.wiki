@@ -131,7 +131,7 @@ cd gsa
 git clone git@github.com:jmcusick/speedruns.git
 ~~~
 
-3. **Add credentials file (see slack)**
+3. **Add credentials file (see discord)**
 
 ## Change to Local Server
 
