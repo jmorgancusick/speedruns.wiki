@@ -114,6 +114,10 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
 ### TODO: more requirements (bower, angular, etc.)
 
+5. Install Bower
+
+    `sudo npm install -g bower`
+
 ## Setup Repo
 
 1. [Setup git ssh key](https://github.com/jmcusick/speedruns/wiki/Setup-Git-SSH-Key)
