@@ -133,13 +133,7 @@ git clone git@github.com:jmcusick/speedruns.git
 
 3. **Add credentials file (see discord)**
 
-## Change to Local Server
-
-1. Open ~/Documents/gsa/speedruns/angular/package.json
-
-1. Change "start" line to read:
-
-    `"start": "http-server -a 127.0.0.1 -p 8000 -c-1 ./app",`
+    * **Note:** can ignore this step if just developing front-end
 
 ## Start Front-End Server
 
