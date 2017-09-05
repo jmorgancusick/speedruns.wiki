@@ -111,9 +111,6 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
         * **Note:** use given password
 
-
-### TODO: more requirements (bower, angular, etc.)
-
 5. Install Bower
 
     `sudo npm install -g bower`
