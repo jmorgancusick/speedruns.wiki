@@ -133,4 +133,8 @@ git clone git@github.com:jmcusick/speedruns.git
 
 3. **Add credentials file (see slack)**
 
-## Start Server
+## Start Front-End Server
+
+1. `cd ~/Documents/gsa/speedruns/angular`
+
+2. `npm start`
