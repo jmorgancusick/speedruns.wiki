@@ -105,7 +105,7 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
         * **Note:** blank password
 
-        `mysql -u sdd -p -h currencyhft.com`
+        `mysql -u auth -p -h ec2-13-59-191-87.us-east-2.compute.amazonaws.com`
 
         * **Note:** use given password in slack
 
