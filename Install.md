@@ -139,7 +139,7 @@ git clone git@github.com:jmcusick/speedruns.git
 
 1. Change "start" line to read:
 
-    `"start": "http-server -a 127.0.0.1 -p 8000 -c-1 ./app"`
+    `"start": "http-server -a 127.0.0.1 -p 8000 -c-1 ./app",`
 
 ## Start Front-End Server
 
